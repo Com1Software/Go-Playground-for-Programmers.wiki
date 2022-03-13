@@ -1,4 +1,3 @@
-![Go](https://www.youtube.com/watch?v=TCYsY5B8hcQ)
 
 [Go - Dev](https://go.dev/)
 

@@ -20,4 +20,4 @@
 
 
 [![IMAGE ALT TEXT HERE](http://undertheradarmag.com/uploads/article_images/the-black-keys-go-video-screenshot.jpg)$](https://www.youtube.com/watch?v=TCYsY5B8hcQ)
-![Go](https://www.eternaldev.com/static/bd050a890f2d9f5e9819d6253be0797c/40a1d/o6aczwfv_400x400.webp)
+![Go](https://cdn.w600.comps.canstockphoto.com/golang-programming-languages-large-text-illustration_csp73086728.jpg)

@@ -1,4 +1,4 @@
-![Go](https://miro.medium.com/max/790/1*mWU0yD57BQ4RyHUnqLQLkA.jpeg) 
+> > ![Go](https://miro.medium.com/max/790/1*mWU0yD57BQ4RyHUnqLQLkA.jpeg) 
 
 [Go-Playground-for-Programmers](https://github.com/Com1Software/Go-Playground-for-Programmers)
 

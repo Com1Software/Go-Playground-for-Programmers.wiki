@@ -16,7 +16,7 @@
 
 [HG-Git](https://hg-git.github.io/)
 
-[Knowmercy](https://github.com/knowmercy)
+[KnowMercy](https://github.com/knowmercy)
 
 
 [$![IMAGE ALT TEXT HERE](http://undertheradarmag.com/uploads/article_images/the-black-keys-go-video-screenshot.jpg)$](https://www.youtube.com/watch?v=TCYsY5B8hcQ)

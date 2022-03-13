@@ -6,7 +6,11 @@
 
 [Test DBF-Package](https://github.com/Com1Software/Test-DBF-Package)
 
-[Go - Dev](https://go.dev/)
+[Go - go.dev ](https://go.dev/)
+
+[Go Modules](https://go.dev/blog/using-go-modules)
+
+[Go Module Tutorial ](https://go.dev/doc/tutorial/call-module-code)
 
 [Mercurial](https://www.mercurial-scm.org/)
 

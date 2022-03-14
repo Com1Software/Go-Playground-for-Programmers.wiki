@@ -16,6 +16,8 @@
 
 [HG-Git](https://hg-git.github.io/)
 
+[Go Tools](https://github.com/golang/tools)
+
 [KnowMercy](https://github.com/knowmercy)
 
 

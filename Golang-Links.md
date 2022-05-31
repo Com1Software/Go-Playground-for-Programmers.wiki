@@ -16,6 +16,8 @@
 
 [HG-Git](https://hg-git.github.io/)
 
+[Go on AWS via Beanstalk ](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/go-getstarted.html)
+
 [Go Tools](https://github.com/golang/tools)
 
 [KnowMercy](https://github.com/knowmercy)
